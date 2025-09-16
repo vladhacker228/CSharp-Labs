@@ -1,0 +1,14 @@
+C:\TwitchLink\power\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+C:\TwitchLink\power\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+C:\TwitchLink\power\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+C:\TwitchLink\power\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+C:\TwitchLink\power\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+C:\TwitchLink\power\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll
